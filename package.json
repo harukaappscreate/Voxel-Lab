@@ -1,0 +1,16 @@
+{
+  "name": "voxel-lab",
+  "version": "1.0.0",
+  "private": true,
+  "author": "haruka_apps",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*"
+  ],
+  "devDependencies": {
+    "eslint": "^9.27.0",
+    "oxfmt": "^0.35.0",
+    "oxlint": "^1.50.0",
+    "typescript-eslint": "^8.33.0"
+  }
+}

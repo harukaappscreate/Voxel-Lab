@@ -1,0 +1,43 @@
+# Lock files & Package Manager internal patches
+yarn.lock
+node_modules
+.pnpm-store
+.yarn/*
+!.yarn/releases
+.yarn/patches/
+
+# Next.js & Build outputs
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# Environment variables & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# Unused mobile & legacy config tools
+.easignore
+.eslintignore
+.oxfmtrc.json
+.oxlintrc.json
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+*.pem
+
+# Testing & Logs
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
