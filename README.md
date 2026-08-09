@@ -61,7 +61,9 @@ OPENROUTER_IMAGE_MODEL=google/gemini-3.1-flash-image
 ```
 
 ### 4. 開発サーバーの起動
+`apps/web` ディレクトリに移動して開発サーバーを起動します。
 ```bash
+cd apps/web
 npm run dev
 ```
 
